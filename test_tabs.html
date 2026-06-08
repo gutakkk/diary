@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тест</title>
+<style>
+body{font-family:sans-serif;margin:0;background:#f5f5f5}
+.nav{background:#1D9E75;padding:10px;display:flex;gap:8px;overflow-x:auto}
+.nav button{padding:10px 16px;border:none;border-radius:20px;background:rgba(255,255,255,0.2);color:#fff;font-size:14px;cursor:pointer;white-space:nowrap;font-family:sans-serif}
+.nav button.on{background:#fff;color:#1D9E75;font-weight:bold}
+.pg{display:none;padding:20px}
+.pg.on{display:block}
+.pg h2{font-size:20px;margin-bottom:10px}
+.pg p{font-size:15px;color:#555;line-height:1.6}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <button onclick="show('a')">👤 Профіль</button>
+  <button onclick="show('b')">❤️ Здоров'я</button>
+  <button onclick="show('c')">🎯 Цілі</button>
+  <button onclick="show('d')">🍽 Харчування</button>
+  <button onclick="show('e')">🏃 Активність</button>
+  <button onclick="show('f')">🌙 Сон</button>
+  <button onclick="show('g')">✨ Підсумок</button>
+</div>
+
+<div id="pa" class="pg on">
+  <h2>👤 Профіль</h2>
+  <p>Це розділ профілю. Якщо ти бачиш цей текст і можеш переходити між вкладками — все працює!</p>
+  <p style="margin-top:10px;color:#1D9E75;font-weight:bold">✅ JS працює</p>
+</div>
+<div id="pb" class="pg">
+  <h2>❤️ Здоров'я</h2>
+  <p>Розділ здоров'я відкрився! Вкладки працюють.</p>
+</div>
+<div id="pc" class="pg">
+  <h2>🎯 Цілі</h2>
+  <p>Розділ цілей відкрився!</p>
+</div>
+<div id="pd" class="pg">
+  <h2>🍽 Харчування</h2>
+  <p>Розділ харчування відкрився!</p>
+</div>
+<div id="pe" class="pg">
+  <h2>🏃 Активність</h2>
+  <p>Розділ активності відкрився!</p>
+</div>
+<div id="pf" class="pg">
+  <h2>🌙 Сон</h2>
+  <p>Розділ сну відкрився!</p>
+</div>
+<div id="pg" class="pg">
+  <h2>✨ Підсумок</h2>
+  <p>Розділ підсумку відкрився!</p>
+</div>
+
+<script>
+function show(t) {
+  var ids = ['a','b','c','d','e','f','g'];
+  for (var i = 0; i < ids.length; i++) {
+    var p = document.getElementById('p' + ids[i]);
+    if (p) p.style.display = (ids[i] === t) ? 'block' : 'none';
+  }
+}
+</script>
+</body>
+</html>
